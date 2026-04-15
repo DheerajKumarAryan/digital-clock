@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1b1b1b;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Main container */
+.main {
+  display: flex;
+  flex-direction: column; /* 🔥 important */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #000;
+  gap: 20px;
+}
+
+/* Clock box */
+.main h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90px;
+  width: 280px;
+  background-color: #1f1e1e;
+  border-radius: 12px;
+  font-size: 35px;
+  letter-spacing: 3px;
+  color: #00ffcc;
+
+  /* Glow effect */
+  box-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+}
+
+/* Date styling */
+#date {
+  font-size: 18px;
+  color: #00ffcc;
+  letter-spacing: 2px;
+  background: #1f1e1e;
+  padding: 6px 18px;
+  border-radius: 6px;
+
+  /* soft glow */
+  box-shadow: 0 0 5px #00ffcc;
+}
+
+/* Button styling */
+button {
+  padding: 10px 25px;
+  border: none;
+  background: #00ffcc;
+  color: black;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+  background: #00ccaa;
+  transform: scale(1.05);
+}
+
+/* Click effect */
+button:active {
+  transform: scale(0.95);
+}
